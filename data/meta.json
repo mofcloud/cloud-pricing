@@ -1,0 +1,31 @@
+{
+  "synced_at": "2026-12-04T21:55:13Z",
+  "rows": {
+    "instances.csv": 11544,
+    "gpu-instances.csv": 758,
+    "instance-regions.csv.gz": 185715,
+    "disks.csv": 2075,
+    "egress.csv": 498,
+    "bandwidth.csv": 184,
+    "public-ip.csv": 648
+  },
+  "providers": [
+    "AWS",
+    "AlibabaCloud",
+    "AlibabaCloudIntl",
+    "Azure",
+    "BaiduCloud",
+    "GCP",
+    "HuaweiCloud",
+    "HuaweiCloudIntl",
+    "Linode",
+    "OCI",
+    "TencentCloud",
+    "TencentCloudIntl",
+    "UCloud",
+    "Volcengine",
+    "Vultr"
+  ],
+  "source": "https://mofcloud.com/tools",
+  "license": "CC-BY-4.0"
+}
