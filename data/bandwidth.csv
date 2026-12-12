@@ -1,0 +1,185 @@
+provider,region,region_name,country,charge_type,first_mbps_usd_month,avg_usd_per_mbps_at_100mbps,usd_per_100mbps_month
+AlibabaCloud,ap-northeast-1,Tokyo,JP,subscription,5.239,16.8523,1685.2276
+AlibabaCloud,ap-northeast-2,Seoul,KR,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,ap-southeast-1,Singapore,SG,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,ap-southeast-3,Kuala Lumpur,MY,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,ap-southeast-5,Jakarta,ID,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,ap-southeast-6,Manila,PH,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,ap-southeast-7,Bangkok,TH,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,ap-southeast-8,Jakarta,ID,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-beijing,Beijing,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-chengdu,Chengdu,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-guangzhou,Guangzhou,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-hangzhou,Hangzhou,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-hangzhou-acdr-ut-1,Hangzhou,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-hangzhou-acdr-ut-3,Hangzhou,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-heyuan,Heyuan,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-heyuan-acdr-1,Heyuan,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-hongkong,Hong Kong,HK,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-huhehaote,Hohhot,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-qingdao,Qingdao,CN,subscription,3.2744,13.6434,1364.3358
+AlibabaCloud,cn-qingdao-acdr-ut-1,Qingdao,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-shanghai,Shanghai,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-shenzhen,Shenzhen,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-wuhan-lr,Wuhan,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-wulanchabu,Ulanqab,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-wulanchabu-acdr-1,Ulanqab,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-wulanchabu-acdr-ut-1,Ulanqab,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-wulanchabu-gic-1,Ulanqab,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-zhangjiakou,Zhangjiakou,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,cn-zhongwei,Zhongwei,CN,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,eu-central-1,Frankfurt,DE,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,eu-west-1,London,GB,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,eu-west-2,London,GB,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,eu-west-3,eu-west-3,,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,me-east-1,Dubai,AE,subscription,15.2806,15.2806,1528.0561
+AlibabaCloud,na-south-1,Mexico City,MX,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,sa-east-1,Sao Paulo,BR,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,us-east-1,N. Virginia,US,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,us-southeast-1,us-southeast-1,,subscription,4.3659,14.7348,1473.4827
+AlibabaCloud,us-west-1,Silicon Valley,US,subscription,4.3659,14.7348,1473.4827
+AlibabaCloudIntl,ap-northeast-1,Tokyo,JP,subscription,5.1708,16.7292,1672.9167
+AlibabaCloudIntl,ap-northeast-2,Seoul,KR,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,ap-southeast-1,Singapore,SG,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,ap-southeast-3,Kuala Lumpur,MY,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,ap-southeast-5,Jakarta,ID,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,ap-southeast-6,Manila,PH,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,ap-southeast-7,Bangkok,TH,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,ap-southeast-8,Jakarta,ID,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-beijing,Beijing,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-chengdu,Chengdu,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-guangzhou,Guangzhou,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-hangzhou,Hangzhou,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-heyuan,Heyuan,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-hongkong,Hong Kong,HK,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-huhehaote,Hohhot,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-qingdao,Qingdao,CN,subscription,3.3458,13.4594,1345.9375
+AlibabaCloudIntl,cn-shanghai,Shanghai,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-shenzhen,Shenzhen,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-wulanchabu,Ulanqab,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-zhangjiakou,Zhangjiakou,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,cn-zhongwei,Zhongwei,CN,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,eu-central-1,Frankfurt,DE,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,eu-west-1,London,GB,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,eu-west-2,London,GB,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,eu-west-3,eu-west-3,,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,me-central-1,Riyadh,SA,subscription,5.1708,17.596,1759.6042
+AlibabaCloudIntl,me-east-1,Dubai,AE,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,na-south-1,Mexico City,MX,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,sa-east-1,Sao Paulo,BR,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,us-east-1,N. Virginia,US,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,us-southeast-1,us-southeast-1,,subscription,4.2583,14.6608,1466.0833
+AlibabaCloudIntl,us-west-1,Silicon Valley,US,subscription,4.2583,14.6608,1466.0833
+BaiduCloud,bd,Baoding,CN,subscription,3.4389,10.967,1096.7017
+BaiduCloud,bj,Beijing,CN,subscription,3.4389,10.967,1096.7017
+BaiduCloud,cd,Chengdu,CN,subscription,3.4389,10.967,1096.7017
+BaiduCloud,fsh,Shanghai,CN,subscription,3.4389,10.967,1096.7017
+BaiduCloud,fwh,Wuhan,CN,subscription,3.4389,10.967,1096.7017
+BaiduCloud,gz,Guangzhou,CN,subscription,3.4389,10.967,1096.7017
+BaiduCloud,hkg,Hong Kong,HK,subscription,4.0369,12.9855,1298.5487
+BaiduCloud,su,Suzhou,CN,subscription,3.4389,10.967,1096.7017
+HuaweiCloud,ap-southeast-1,Hong Kong,HK,subscription,4.4855,14.4283,1442.8319
+HuaweiCloud,ap-southeast-2,Bangkok,TH,subscription,5.3527,10.4377,1043.773
+HuaweiCloud,cn-east-2,Shanghai,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-east-201,Shanghai,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-east-3,Shanghai,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-east-4,Shanghai,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-east-5,Qingdao,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-east-6,cn-east-6,,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-north-11,Beijing,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-north-12,Ulanqab,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-north-219,Ulanqab,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-north-4,Beijing,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-north-9,Ulanqab,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-northeast-1,Shenyang,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-south-1,Guangzhou,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-south-4,Guangzhou,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-southwest-2,Guiyang,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,cn-southwest-3,Guiyang,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloud,global-cbc-1,Beijing,CN,subscription,3.4389,11.5352,1153.5179
+HuaweiCloudIntl,ap-southeast-1,Hong Kong,HK,subscription,4.86,15.633,1563.3
+HuaweiCloudIntl,ap-southeast-2,Bangkok,TH,subscription,4.86,9.477,947.7
+HuaweiCloudIntl,cn-east-2,Shanghai,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-east-3,Shanghai,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-east-4,Shanghai,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-east-5,Qingdao,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-north-1,Beijing,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-north-12,Ulanqab,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-north-4,Beijing,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-north-9,Ulanqab,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-south-1,Guangzhou,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,cn-southwest-2,Guiyang,CN,subscription,3.54,11.8715,1187.15
+HuaweiCloudIntl,global-cbc-1,Beijing,CN,subscription,4.86,15.633,1563.3
+TencentCloud,ap-bangkok,Bangkok,TH,subscription,4.4855,14.4283,1442.8319
+TencentCloud,ap-beijing,Beijing,CN,subscription,2.9903,12.9556,1295.5584
+TencentCloud,ap-chengdu,Chengdu,CN,subscription,2.6913,11.5157,1151.5742
+TencentCloud,ap-chongqing,Chongqing,CN,subscription,2.6913,11.5157,1151.5742
+TencentCloud,ap-guangzhou,Guangzhou,CN,subscription,2.9903,12.9556,1295.5584
+TencentCloud,ap-hongkong,Hong Kong,HK,subscription,2.9903,12.9556,1295.5584
+TencentCloud,ap-jakarta,Jakarta,ID,subscription,3.7379,11.5501,1155.0131
+TencentCloud,ap-johorbahru,Johor Bahru,MY,subscription,3.4389,11.5352,1153.5179
+TencentCloud,ap-nanjing,Nanjing,CN,subscription,2.9903,12.9556,1295.5584
+TencentCloud,ap-osaka,Osaka,JP,subscription,3.7379,11.5501,1155.0131
+TencentCloud,ap-seoul,Seoul,KR,subscription,2.9903,11.5128,1151.2752
+TencentCloud,ap-shanghai,Shanghai,CN,subscription,2.9903,12.9556,1295.5584
+TencentCloud,ap-singapore,Singapore,SG,subscription,2.9903,12.9556,1295.5584
+TencentCloud,ap-tokyo,Tokyo,JP,subscription,3.7379,11.5501,1155.0131
+TencentCloud,eu-frankfurt,Frankfurt,DE,subscription,2.9903,11.5128,1151.2752
+TencentCloud,me-saudi-arabia,Riyadh,SA,subscription,4.4855,14.4283,1442.8319
+TencentCloud,na-ashburn,N. Virginia,US,subscription,4.4855,14.4283,1442.8319
+TencentCloud,na-queretaro,na-queretaro,,subscription,4.4855,14.4283,1442.8319
+TencentCloud,na-siliconvalley,Silicon Valley,US,subscription,4.4855,14.4283,1442.8319
+TencentCloud,sa-saopaulo,Sao Paulo,BR,subscription,4.4855,14.4283,1442.8319
+TencentCloudIntl,ap-bangkok,Bangkok,TH,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-beijing,Beijing,CN,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-chengdu,Chengdu,CN,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-chongqing,Chongqing,CN,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-guangzhou,Guangzhou,CN,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-hongkong,Hong Kong,HK,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-jakarta,Jakarta,ID,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-johorbahru,Johor Bahru,MY,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-nanjing,Nanjing,CN,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-osaka,Osaka,JP,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-seoul,Seoul,KR,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-shanghai,Shanghai,CN,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-singapore,Singapore,SG,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,ap-tokyo,Tokyo,JP,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,eu-frankfurt,Frankfurt,DE,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,me-saudi-arabia,Riyadh,SA,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,na-ashburn,N. Virginia,US,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,na-queretaro,na-queretaro,,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,na-siliconvalley,Silicon Valley,US,subscription,3.4,11.4085,1140.85
+TencentCloudIntl,sa-saopaulo,Sao Paulo,BR,subscription,3.4,11.4085,1140.85
+UCloud,afr-nigeria,Lagos,NG,subscription,4.4855,14.4283,1442.8319
+UCloud,bra-saopaulo,Sao Paulo,BR,subscription,4.4855,14.4283,1442.8319
+UCloud,cn-bj2,Beijing,CN,subscription,3.7379,14.3909,1439.094
+UCloud,cn-gd,Guangzhou,CN,subscription,3.7379,14.3909,1439.094
+UCloud,cn-guiyang1,Guiyang,CN,subscription,3.7379,14.3909,1439.094
+UCloud,cn-sh2,Shanghai,CN,subscription,3.7379,14.3909,1439.094
+UCloud,cn-wlcb,Ulanqab,CN,subscription,3.7379,14.3909,1439.094
+UCloud,ge-fra,Frankfurt,DE,subscription,4.4855,14.4283,1442.8319
+UCloud,hk,Hong Kong,HK,subscription,4.4855,14.4283,1442.8319
+UCloud,idn-jakarta,Jakarta,ID,subscription,4.4855,14.4283,1442.8319
+UCloud,ind-mumbai,Mumbai,IN,subscription,4.4855,14.4283,1442.8319
+UCloud,jpn-tky,Tokyo,JP,subscription,4.4855,14.4283,1442.8319
+UCloud,kr-seoul,Seoul,KR,subscription,4.4855,14.4283,1442.8319
+UCloud,kz-ala,Almaty,KZ,subscription,14.9516,14.9516,1495.1626
+UCloud,mx-mex,Mexico City,MX,subscription,4.4855,14.4283,1442.8319
+UCloud,ph-mnl,Manila,PH,subscription,4.4855,14.4283,1442.8319
+UCloud,pk-khi,Karachi,PK,subscription,14.9516,14.9516,1495.1626
+UCloud,sg,Singapore,SG,subscription,4.4855,14.4283,1442.8319
+UCloud,th-bkk,Bangkok,TH,subscription,4.4855,14.4283,1442.8319
+UCloud,tw-tp,Taipei,TW,subscription,4.4855,14.4283,1442.8319
+UCloud,uae-dubai,Dubai,AE,subscription,4.4855,14.4283,1442.8319
+UCloud,uk-london,London,GB,subscription,4.4855,14.4283,1442.8319
+UCloud,us-ca,Silicon Valley,US,subscription,4.4855,14.4283,1442.8319
+UCloud,us-den,Denver,US,subscription,4.4855,14.4283,1442.8319
+UCloud,us-ws,N. Virginia,US,subscription,4.4855,14.4283,1442.8319
+UCloud,uz-tas,Tashkent,UZ,subscription,26.9129,26.9129,2691.2926
+UCloud,vn-sng,Ho Chi Minh City,VN,subscription,4.4855,14.4283,1442.8319
+Volcengine,ap-southeast-1,Johor Bahru,MY,subscription,2.9903,11.5128,1151.2752
+Volcengine,ap-southeast-3,Jakarta,ID,subscription,2.9903,11.5128,1151.2752
+Volcengine,cn-beijing,Beijing,CN,subscription,3.4389,14.385,1438.4959
+Volcengine,cn-guangzhou,Guangzhou,CN,subscription,3.4389,14.385,1438.4959
+Volcengine,cn-hongkong,Hong Kong,HK,subscription,2.9903,12.9332,1293.3156
+Volcengine,cn-shanghai,Shanghai,CN,subscription,3.4389,14.385,1438.4959
