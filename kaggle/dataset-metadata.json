@@ -1,0 +1,544 @@
+{
+  "title": "Cloud Pricing: AWS, Azure, GCP, China (daily)",
+  "subtitle": "Daily VM, GPU, disk, egress and IP list prices from 15 clouds, in USD",
+  "id": "dongxunyin/cloud-pricing",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "gpu",
+    "business",
+    "computer science"
+  ],
+  "expectedUpdateFrequency": "daily",
+  "description": "Daily-updated open data on **VM, GPU, block storage, egress, bandwidth and public IP prices** from 15 cloud price catalogs (AWS, Azure, Google Cloud, Oracle, Alibaba Cloud, Tencent Cloud, Huawei Cloud, Volcengine, Baidu, UCloud, Linode, Vultr), normalized to USD with the original currency kept.\n\nMaintained by [MofCloud](https://mofcloud.com/tools). Compare the same prices with the [MofCloud cloud price comparison tools](https://mofcloud.com/tools). Field documentation and source: https://github.com/mofcloud/cloud-pricing\n\nThis dataset holds only the latest daily snapshot (no history).\n\nFiles: `instances.csv` (one row per provider and instance type), `gpu-instances.csv`, `instance-regions.csv.gz` (every type in every region), `disks.csv`, `egress.csv`, `bandwidth.csv`, `public-ip.csv`, `changes.json` (price changes in the last 30 days), `meta.json` (sync time and row counts).\n\nList prices before discounts, without OS license or tax.\n\nAttribution: Data from MofCloud (https://mofcloud.com/tools), CC BY 4.0.",
+  "resources": [
+    {
+      "path": "instances.csv",
+      "description": "One row per provider and instance type: specs plus the cheapest on-demand, spot and reserved prices and their regions. List prices in USD.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider ID, e.g. AWS, Azure, GCP, AlibabaCloud, TencentCloud, HuaweiCloud (full list in meta.json)",
+            "type": "string"
+          },
+          {
+            "name": "instance_type",
+            "description": "Instance type name as the provider calls it",
+            "type": "string"
+          },
+          {
+            "name": "family",
+            "description": "Instance family",
+            "type": "string"
+          },
+          {
+            "name": "vcpu",
+            "description": "Number of vCPUs",
+            "type": "number"
+          },
+          {
+            "name": "memory_gib",
+            "description": "Memory in GiB",
+            "type": "number"
+          },
+          {
+            "name": "arch",
+            "description": "CPU architecture: x86 or arm",
+            "type": "string"
+          },
+          {
+            "name": "cpu_mode",
+            "description": "dedicated, shared, or burstable (CPU credit / baseline performance types such as AWS T, Azure B, Alibaba t6)",
+            "type": "string"
+          },
+          {
+            "name": "gpu_model",
+            "description": "Normalized accelerator model; blank for CPU-only types",
+            "type": "string"
+          },
+          {
+            "name": "gpu_count",
+            "description": "Accelerators per instance; blank for CPU-only types",
+            "type": "number"
+          },
+          {
+            "name": "gpu_memory_gib",
+            "description": "Memory per accelerator in GiB; blank for CPU-only types",
+            "type": "number"
+          },
+          {
+            "name": "regions",
+            "description": "Number of regions that sell this instance type",
+            "type": "integer"
+          },
+          {
+            "name": "on_demand_usd_hour",
+            "description": "Cheapest pay-as-you-go list price across regions, USD per hour",
+            "type": "number"
+          },
+          {
+            "name": "on_demand_usd_month",
+            "description": "on_demand_usd_hour x 730 hours, USD per month",
+            "type": "number"
+          },
+          {
+            "name": "on_demand_region",
+            "description": "Region with the cheapest on-demand price",
+            "type": "string"
+          },
+          {
+            "name": "on_demand_currency",
+            "description": "Original currency of that region's price (e.g. USD, CNY)",
+            "type": "string"
+          },
+          {
+            "name": "on_demand_native_hour",
+            "description": "On-demand price per hour in the original currency, same region",
+            "type": "number"
+          },
+          {
+            "name": "spot_usd_hour",
+            "description": "Cheapest spot / preemptible price, USD per hour; blank if no spot market",
+            "type": "number"
+          },
+          {
+            "name": "spot_region",
+            "description": "Region with the cheapest spot price",
+            "type": "string"
+          },
+          {
+            "name": "reserved_usd_hour",
+            "description": "Cheapest effective hourly price with commitment (reserved instance or subscription), USD; blank if none",
+            "type": "number"
+          },
+          {
+            "name": "reserved_term",
+            "description": "Commitment term of that price: 1y, 3y or 5y",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "description": "MofCloud page with every region, billing option and cross-cloud equivalents",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "gpu-instances.csv",
+      "description": "The GPU / AI accelerator subset of instances.csv (same columns).",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider ID, e.g. AWS, Azure, GCP, AlibabaCloud, TencentCloud, HuaweiCloud (full list in meta.json)",
+            "type": "string"
+          },
+          {
+            "name": "instance_type",
+            "description": "Instance type name as the provider calls it",
+            "type": "string"
+          },
+          {
+            "name": "family",
+            "description": "Instance family",
+            "type": "string"
+          },
+          {
+            "name": "vcpu",
+            "description": "Number of vCPUs",
+            "type": "number"
+          },
+          {
+            "name": "memory_gib",
+            "description": "Memory in GiB",
+            "type": "number"
+          },
+          {
+            "name": "arch",
+            "description": "CPU architecture: x86 or arm",
+            "type": "string"
+          },
+          {
+            "name": "cpu_mode",
+            "description": "dedicated, shared, or burstable (CPU credit / baseline performance types such as AWS T, Azure B, Alibaba t6)",
+            "type": "string"
+          },
+          {
+            "name": "gpu_model",
+            "description": "Normalized accelerator model; blank for CPU-only types",
+            "type": "string"
+          },
+          {
+            "name": "gpu_count",
+            "description": "Accelerators per instance; blank for CPU-only types",
+            "type": "number"
+          },
+          {
+            "name": "gpu_memory_gib",
+            "description": "Memory per accelerator in GiB; blank for CPU-only types",
+            "type": "number"
+          },
+          {
+            "name": "regions",
+            "description": "Number of regions that sell this instance type",
+            "type": "integer"
+          },
+          {
+            "name": "on_demand_usd_hour",
+            "description": "Cheapest pay-as-you-go list price across regions, USD per hour",
+            "type": "number"
+          },
+          {
+            "name": "on_demand_usd_month",
+            "description": "on_demand_usd_hour x 730 hours, USD per month",
+            "type": "number"
+          },
+          {
+            "name": "on_demand_region",
+            "description": "Region with the cheapest on-demand price",
+            "type": "string"
+          },
+          {
+            "name": "on_demand_currency",
+            "description": "Original currency of that region's price (e.g. USD, CNY)",
+            "type": "string"
+          },
+          {
+            "name": "on_demand_native_hour",
+            "description": "On-demand price per hour in the original currency, same region",
+            "type": "number"
+          },
+          {
+            "name": "spot_usd_hour",
+            "description": "Cheapest spot / preemptible price, USD per hour; blank if no spot market",
+            "type": "number"
+          },
+          {
+            "name": "spot_region",
+            "description": "Region with the cheapest spot price",
+            "type": "string"
+          },
+          {
+            "name": "reserved_usd_hour",
+            "description": "Cheapest effective hourly price with commitment (reserved instance or subscription), USD; blank if none",
+            "type": "number"
+          },
+          {
+            "name": "reserved_term",
+            "description": "Commitment term of that price: 1y, 3y or 5y",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "description": "MofCloud page with every region, billing option and cross-cloud equivalents",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "instance-regions.csv",
+      "description": "Every instance type in every region (gzipped CSV): on-demand price in USD and original currency, and spot price.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider ID, e.g. AWS, Azure, GCP, AlibabaCloud, TencentCloud, HuaweiCloud (full list in meta.json)",
+            "type": "string"
+          },
+          {
+            "name": "instance_type",
+            "description": "Instance type name as the provider calls it",
+            "type": "string"
+          },
+          {
+            "name": "vcpu",
+            "description": "Number of vCPUs",
+            "type": "number"
+          },
+          {
+            "name": "memory_gib",
+            "description": "Memory in GiB",
+            "type": "number"
+          },
+          {
+            "name": "cpu_mode",
+            "description": "dedicated, shared, or burstable (CPU credit / baseline performance types such as AWS T, Azure B, Alibaba t6)",
+            "type": "string"
+          },
+          {
+            "name": "gpu_model",
+            "description": "Normalized accelerator model; blank for CPU-only types",
+            "type": "string"
+          },
+          {
+            "name": "gpu_count",
+            "description": "Accelerators per instance; blank for CPU-only types",
+            "type": "number"
+          },
+          {
+            "name": "region",
+            "description": "Region ID as the provider names it",
+            "type": "string"
+          },
+          {
+            "name": "region_name",
+            "description": "English region name",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "Country code of the region",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "description": "Original currency of the catalog price",
+            "type": "string"
+          },
+          {
+            "name": "on_demand_native_hour",
+            "description": "On-demand price per hour in the original currency, same region",
+            "type": "number"
+          },
+          {
+            "name": "on_demand_usd_hour",
+            "description": "Cheapest pay-as-you-go list price across regions, USD per hour",
+            "type": "number"
+          },
+          {
+            "name": "spot_usd_hour",
+            "description": "Cheapest spot / preemptible price, USD per hour; blank if no spot market",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "path": "disks.csv",
+      "description": "Block storage price per GiB-month for each disk type and region.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider ID, e.g. AWS, Azure, GCP, AlibabaCloud, TencentCloud, HuaweiCloud (full list in meta.json)",
+            "type": "string"
+          },
+          {
+            "name": "disk_type",
+            "description": "Disk type name as the provider calls it",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "description": "hdd, standard_ssd, balanced_ssd, perf_ssd or ultra",
+            "type": "string"
+          },
+          {
+            "name": "media",
+            "description": "SSD or HDD",
+            "type": "string"
+          },
+          {
+            "name": "pricing_model",
+            "description": "per_gib (billed per GiB), size_tier (billed by size tier), provisioned (IOPS/throughput provisioned separately) or fixed",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "description": "Region ID as the provider names it",
+            "type": "string"
+          },
+          {
+            "name": "region_name",
+            "description": "English region name",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "Country code of the region",
+            "type": "string"
+          },
+          {
+            "name": "usd_per_gib_month",
+            "description": "Price per GiB-month in USD; for size_tier and provisioned disks the base capacity price only",
+            "type": "number"
+          },
+          {
+            "name": "currency",
+            "description": "Original currency of the catalog price",
+            "type": "string"
+          },
+          {
+            "name": "native_per_gib_month",
+            "description": "Price per GiB-month in the original currency",
+            "type": "number"
+          },
+          {
+            "name": "max_iops",
+            "description": "Maximum IOPS of the disk type",
+            "type": "number"
+          },
+          {
+            "name": "max_throughput_mbps",
+            "description": "Maximum throughput of the disk type, MB/s",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "path": "egress.csv",
+      "description": "Internet egress (data transfer out) prices per provider and region.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider ID, e.g. AWS, Azure, GCP, AlibabaCloud, TencentCloud, HuaweiCloud (full list in meta.json)",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "description": "Region ID as the provider names it",
+            "type": "string"
+          },
+          {
+            "name": "region_name",
+            "description": "English region name",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "Country code of the region",
+            "type": "string"
+          },
+          {
+            "name": "first_gb_usd",
+            "description": "Price of the first paid GB of internet egress, USD",
+            "type": "number"
+          },
+          {
+            "name": "avg_usd_per_gb_at_1tib",
+            "description": "Average USD per GB for 1 TiB/month after free and volume tiers",
+            "type": "number"
+          },
+          {
+            "name": "usd_per_1tib_month",
+            "description": "Cost of 1 TiB/month of egress after free and volume tiers, USD",
+            "type": "number"
+          },
+          {
+            "name": "destination_based",
+            "description": "yes when the price depends on the destination, else blank",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "bandwidth.csv",
+      "description": "Fixed-bandwidth (per Mbps) prices per provider and region, common on Chinese clouds.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider ID, e.g. AWS, Azure, GCP, AlibabaCloud, TencentCloud, HuaweiCloud (full list in meta.json)",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "description": "Region ID as the provider names it",
+            "type": "string"
+          },
+          {
+            "name": "region_name",
+            "description": "English region name",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "Country code of the region",
+            "type": "string"
+          },
+          {
+            "name": "charge_type",
+            "description": "Billing mode (subscription in the current data)",
+            "type": "string"
+          },
+          {
+            "name": "first_mbps_usd_month",
+            "description": "Monthly price of the first Mbps of fixed bandwidth, USD",
+            "type": "number"
+          },
+          {
+            "name": "avg_usd_per_mbps_at_100mbps",
+            "description": "Average USD per Mbps-month when buying 100 Mbps",
+            "type": "number"
+          },
+          {
+            "name": "usd_per_100mbps_month",
+            "description": "Cost of 100 Mbps for one month, USD",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "path": "public-ip.csv",
+      "description": "Public / elastic IP price per provider and region, attached and idle.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "description": "Provider ID, e.g. AWS, Azure, GCP, AlibabaCloud, TencentCloud, HuaweiCloud (full list in meta.json)",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "description": "Region ID as the provider names it",
+            "type": "string"
+          },
+          {
+            "name": "region_name",
+            "description": "English region name",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "description": "Country code of the region",
+            "type": "string"
+          },
+          {
+            "name": "scope",
+            "description": "eip_bound (attached to a running instance) or eip_idle (unattached)",
+            "type": "string"
+          },
+          {
+            "name": "usd_hour",
+            "description": "Public IP price, USD per hour",
+            "type": "number"
+          },
+          {
+            "name": "usd_month",
+            "description": "Public IP price, USD per month",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "path": "changes.json",
+      "description": "Price changes detected in the last 30 days (JSON: generatedAt, days, summary per day/provider/kind, items with old and new prices; kind is new or removed in the current data)."
+    },
+    {
+      "path": "meta.json",
+      "description": "Snapshot metadata (JSON): synced_at timestamp, row counts per file, provider list, source and license."
+    }
+  ],
+  "userSpecifiedSources": "Collected daily from each cloud provider's official public price lists and pricing APIs (AWS, Azure, Google Cloud, Oracle, Alibaba Cloud, Tencent Cloud, Huawei Cloud, Volcengine, Baidu AI Cloud, UCloud, Linode, Vultr) by the MofCloud pipeline, normalized to USD with the original currency kept. Every row comes from the provider's own list price; no discounts or negotiated rates. Pipeline and field docs: https://github.com/mofcloud/cloud-pricing . Same data in the MofCloud tools: https://mofcloud.com/tools"
+}
