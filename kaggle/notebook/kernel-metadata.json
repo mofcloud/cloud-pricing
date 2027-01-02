@@ -1,0 +1,15 @@
+{
+  "id": "dongxunyin/cloud-pricing-starter",
+  "title": "Cloud Pricing Starter",
+  "code_file": "cloud-pricing-starter.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "dongxunyin/cloud-pricing"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
